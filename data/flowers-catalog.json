@@ -1,0 +1,1589 @@
+{
+  "source": "https://xbgd.fun/flowers/",
+  "guides": "https://xbgd.fun/en/guides/flower-recipes/",
+  "updated": "2026-12-25",
+  "familiesCount": 14,
+  "varietiesCount": 93,
+  "recipesCount": 48,
+  "families": [
+    {
+      "id": "lily",
+      "slug": "lily",
+      "guideUrl": "https://xbgd.fun/en/guides/flower-recipes/lily/",
+      "names": {
+        "en": "Lily",
+        "zh-CN": "百合",
+        "zh-TW": "百合",
+        "ja": "ユリ",
+        "ko": "백합"
+      },
+      "variants": [
+        {
+          "color": "yellow",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Yellow Lily",
+            "zh-CN": "黄百合",
+            "zh-TW": "黃百合",
+            "ja": "黄色いユリ",
+            "ko": "노란 백합"
+          }
+        },
+        {
+          "color": "white",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "White Lily",
+            "zh-CN": "白百合",
+            "zh-TW": "白百合",
+            "ja": "白いユリ",
+            "ko": "하얀 백합"
+          }
+        },
+        {
+          "color": "teal",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Teal Lily",
+            "zh-CN": "青百合",
+            "zh-TW": "青百合",
+            "ja": "青いユリ",
+            "ko": "푸른 백합"
+          }
+        },
+        {
+          "color": "golden_yellow",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Golden Yellow Lily",
+            "zh-CN": "灿黄百合",
+            "zh-TW": "燦黃百合",
+            "ja": "ゴールデンイエローのユリ",
+            "ko": "샛노란 백합"
+          }
+        },
+        {
+          "color": "mauve",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Mauve Lily",
+            "zh-CN": "紫霞百合",
+            "zh-TW": "紫霞百合",
+            "ja": "ペールパープルのユリ",
+            "ko": "보랏빛 노을 백합"
+          }
+        },
+        {
+          "color": "black_velvet",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Black Velvet Lily",
+            "zh-CN": "黑绒百合",
+            "zh-TW": "黑絨百合",
+            "ja": "ブラックベルベットのユリ",
+            "ko": "검은 벨벳 백합"
+          }
+        }
+      ],
+      "recipes": [
+        {
+          "parentA": "mauve",
+          "parentB": "mauve",
+          "result": "black_velvet"
+        },
+        {
+          "parentA": "yellow",
+          "parentB": "white",
+          "result": "golden_yellow"
+        },
+        {
+          "parentA": "teal",
+          "parentB": "teal",
+          "result": "mauve"
+        }
+      ]
+    },
+    {
+      "id": "daisy",
+      "slug": "daisy",
+      "guideUrl": "https://xbgd.fun/en/guides/flower-recipes/daisy/",
+      "names": {
+        "en": "Daisy",
+        "zh-CN": "雏菊",
+        "zh-TW": "小雛菊",
+        "ja": "デイジー",
+        "ko": "데이지"
+      },
+      "variants": [
+        {
+          "color": "white",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "White Daisy",
+            "zh-CN": "白雏菊",
+            "zh-TW": "白雛菊",
+            "ja": "白いデイジー",
+            "ko": "하얀 데이지"
+          }
+        },
+        {
+          "color": "yellow",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Yellow Daisy",
+            "zh-CN": "黄雏菊",
+            "zh-TW": "黃雛菊",
+            "ja": "黄色いデイジー",
+            "ko": "노란 데이지"
+          }
+        },
+        {
+          "color": "teal",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Teal Daisy",
+            "zh-CN": "青雏菊",
+            "zh-TW": "青雛菊",
+            "ja": "青いデイジー",
+            "ko": "파란 데이지"
+          }
+        },
+        {
+          "color": "pastel_pink",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Pastel Pink Daisy",
+            "zh-CN": "淡粉雏菊",
+            "zh-TW": "淡粉雛菊",
+            "ja": "パステルピンクのデイジー",
+            "ko": "연분홍 데이지"
+          }
+        },
+        {
+          "color": "lime",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Lime Daisy",
+            "zh-CN": "青夏雏菊",
+            "zh-TW": "青夏雛菊",
+            "ja": "ライムカラーのデイジー",
+            "ko": "푸른 여름 데이지"
+          }
+        },
+        {
+          "color": "deep_violet",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Violet Daisy",
+            "zh-CN": "堇紫雏菊",
+            "zh-TW": "堇紫雛菊",
+            "ja": "バイオレットパープルのデイジー",
+            "ko": "제비꽃빛 데이지"
+          }
+        }
+      ],
+      "recipes": [
+        {
+          "parentA": "pastel_pink",
+          "parentB": "lime",
+          "result": "deep_violet"
+        },
+        {
+          "parentA": "white",
+          "parentB": "yellow",
+          "result": "pastel_pink"
+        },
+        {
+          "parentA": "teal",
+          "parentB": "teal",
+          "result": "lime"
+        }
+      ]
+    },
+    {
+      "id": "moon_rose",
+      "slug": "moon-rose",
+      "guideUrl": "https://xbgd.fun/en/guides/flower-recipes/moon-rose/",
+      "names": {
+        "en": "Mooncycle Rose",
+        "zh-CN": "月季",
+        "zh-TW": "月季",
+        "ja": "コウシンバラ",
+        "ko": "월계화"
+      },
+      "variants": [
+        {
+          "color": "pink",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Pink Mooncycle Rose",
+            "zh-CN": "粉月季",
+            "zh-TW": "粉月季",
+            "ja": "ピンクのコウシンバラ",
+            "ko": "분홍 월계화"
+          }
+        },
+        {
+          "color": "blue",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Blue Mooncycle Rose",
+            "zh-CN": "蓝月季",
+            "zh-TW": "藍月季",
+            "ja": "青いコウシンバラ",
+            "ko": "푸른 월계화 (파란색)"
+          }
+        },
+        {
+          "color": "teal",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Teal Mooncycle Rose",
+            "zh-CN": "青月季",
+            "zh-TW": "青月季",
+            "ja": "水色のコウシンバラ",
+            "ko": "푸른 월계화 (청색)"
+          }
+        },
+        {
+          "color": "mauve",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Mauve Mooncycle Rose",
+            "zh-CN": "紫霞月季",
+            "zh-TW": "紫霞月季",
+            "ja": "ペールパープルのコウシンバラ",
+            "ko": "보랏빛 노을 월계화"
+          }
+        },
+        {
+          "color": "cream",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Cream Mooncycle Rose",
+            "zh-CN": "奶黄月季",
+            "zh-TW": "奶黃月季",
+            "ja": "クリームイエローのコウシンバラ",
+            "ko": "크림 노랑 월계화"
+          }
+        },
+        {
+          "color": "black_velvet",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Black Velvet Mooncycle Rose",
+            "zh-CN": "黑绒月季",
+            "zh-TW": "黑絨月季",
+            "ja": "ブラックベルベットのコウシンバラ",
+            "ko": "검은 벨벳 월계화"
+          }
+        }
+      ],
+      "recipes": [
+        {
+          "parentA": "mauve",
+          "parentB": "mauve",
+          "result": "black_velvet"
+        },
+        {
+          "parentA": "pink",
+          "parentB": "blue",
+          "result": "mauve"
+        },
+        {
+          "parentA": "teal",
+          "parentB": "teal",
+          "result": "cream"
+        }
+      ]
+    },
+    {
+      "id": "petunia",
+      "slug": "petunia",
+      "guideUrl": "https://xbgd.fun/en/guides/flower-recipes/petunia/",
+      "names": {
+        "en": "Petunia",
+        "zh-CN": "矮牵牛",
+        "zh-TW": "矮牽牛",
+        "ja": "ペチュニア",
+        "ko": "페튜니아"
+      },
+      "variants": [
+        {
+          "color": "white",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "White Petunia",
+            "zh-CN": "白矮牵牛",
+            "zh-TW": "白矮牽牛",
+            "ja": "白いペチュニア",
+            "ko": "하얀 페튜니아"
+          }
+        },
+        {
+          "color": "red",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Red Petunia",
+            "zh-CN": "红矮牵牛",
+            "zh-TW": "紅矮牽牛",
+            "ja": "赤いペチュニア",
+            "ko": "붉은 페튜니아"
+          }
+        },
+        {
+          "color": "purple",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Purple Petunia",
+            "zh-CN": "紫矮牵牛",
+            "zh-TW": "紫矮牽牛",
+            "ja": "紫のペチュニア",
+            "ko": "보라 페튜니아"
+          }
+        },
+        {
+          "color": "light_purple",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Lavender Petunia",
+            "zh-CN": "浅紫矮牵牛",
+            "zh-TW": "淺紫矮牽牛",
+            "ja": "ペールパープルのペチュニア",
+            "ko": "연보라 페튜니아"
+          }
+        },
+        {
+          "color": "morning_glory",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Dawn Petunia",
+            "zh-CN": "朝颜矮牵牛",
+            "zh-TW": "朝顏矮牽牛",
+            "ja": "ドーンピンクのペチュニア",
+            "ko": "나팔꽃빛 페튜니아"
+          }
+        },
+        {
+          "color": "light_blue",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Sky Blue Petunia",
+            "zh-CN": "浅蓝矮牵牛",
+            "zh-TW": "淺藍矮牽牛",
+            "ja": "ライトブルーのペチュニア",
+            "ko": "연한 파랑 페튜니아"
+          }
+        }
+      ],
+      "recipes": []
+    },
+    {
+      "id": "winter_adonis",
+      "slug": "winter-adonis",
+      "guideUrl": "https://xbgd.fun/en/guides/flower-recipes/winter-adonis/",
+      "names": {
+        "en": "Winter Adonis",
+        "zh-CN": "冰凌花",
+        "zh-TW": "冰凌花",
+        "ja": "フクジュソウ",
+        "ko": "얼음꽃"
+      },
+      "variants": [
+        {
+          "color": "orange",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Orange Winter Adonis",
+            "zh-CN": "橙冰凌花",
+            "zh-TW": "橙冰凌花",
+            "ja": "オレンジのフクジュソウ",
+            "ko": "주황 얼음꽃"
+          }
+        },
+        {
+          "color": "white",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "White Winter Adonis",
+            "zh-CN": "白冰凌花",
+            "zh-TW": "白冰凌花",
+            "ja": "白いフクジュソウ",
+            "ko": "하얀 얼음꽃"
+          }
+        },
+        {
+          "color": "red",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Red Winter Adonis",
+            "zh-CN": "红冰凌花",
+            "zh-TW": "紅冰凌花",
+            "ja": "赤いフクジュソウ",
+            "ko": "붉은 얼음꽃"
+          }
+        },
+        {
+          "color": "cream",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Cream Winter Adonis",
+            "zh-CN": "奶黄冰凌花",
+            "zh-TW": "奶黃冰凌花",
+            "ja": "クリームイエローのフクジュソウ",
+            "ko": "크림 노랑 얼음꽃"
+          }
+        },
+        {
+          "color": "blush",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Blush Winter Adonis",
+            "zh-CN": "奶桃冰凌花",
+            "zh-TW": "奶桃冰凌花",
+            "ja": "ベビーピンクのフクジュソウ",
+            "ko": "밀크 피치 얼음꽃"
+          }
+        },
+        {
+          "color": "sky_blue",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Sky Blue Winter Adonis",
+            "zh-CN": "浅蓝冰凌花",
+            "zh-TW": "淺藍冰凌花",
+            "ja": "ライトブルーのフクジュソウ",
+            "ko": "연한 하늘색 얼음꽃"
+          }
+        },
+        {
+          "color": "frostwhite",
+          "tier": "gold",
+          "shop": false,
+          "names": {
+            "en": "Frostwhite Winter Adonis",
+            "zh-CN": "寒霜冰凌花",
+            "zh-TW": "寒霜冰凌花",
+            "ja": "フロストホワイトのフクジュソウ",
+            "ko": "서리빛 얼음꽃"
+          }
+        }
+      ],
+      "recipes": [
+        {
+          "parentA": "white",
+          "parentB": "sky_blue",
+          "result": "frostwhite"
+        },
+        {
+          "parentA": "white",
+          "parentB": "cream",
+          "result": "sky_blue"
+        },
+        {
+          "parentA": "orange",
+          "parentB": "white",
+          "result": "cream"
+        },
+        {
+          "parentA": "red",
+          "parentB": "white",
+          "result": "blush"
+        }
+      ]
+    },
+    {
+      "id": "agapanthus",
+      "slug": "agapanthus",
+      "guideUrl": "https://xbgd.fun/en/guides/flower-recipes/agapanthus/",
+      "names": {
+        "en": "Agapanthus",
+        "zh-CN": "百子莲",
+        "zh-TW": "百子蓮",
+        "ja": "アガパンサス",
+        "ko": "아가판서스"
+      },
+      "variants": [
+        {
+          "color": "blue",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Blue Agapanthus",
+            "zh-CN": "蓝百子莲",
+            "zh-TW": "藍百子蓮",
+            "ja": "青いアガパンサス",
+            "ko": "파란 아가판서스"
+          }
+        },
+        {
+          "color": "white",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "White Agapanthus",
+            "zh-CN": "白百子莲",
+            "zh-TW": "白百子蓮",
+            "ja": "白いアガパンサス",
+            "ko": "하얀 아가판서스"
+          }
+        },
+        {
+          "color": "purple",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Purple Agapanthus",
+            "zh-CN": "紫百子莲",
+            "zh-TW": "紫百子蓮",
+            "ja": "紫のアガパンサス",
+            "ko": "보라 아가판서스"
+          }
+        },
+        {
+          "color": "blue_and_white",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Blue Ice Agapanthus",
+            "zh-CN": "蓝白百子莲",
+            "zh-TW": "藍白百子蓮",
+            "ja": "ブルーホワイトのアガパンサス",
+            "ko": "블루화이트 아가판서스"
+          }
+        },
+        {
+          "color": "blush",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Blush Agapanthus",
+            "zh-CN": "奶桃百子莲",
+            "zh-TW": "奶桃百子蓮",
+            "ja": "ベビーピンクのアガパンサス",
+            "ko": "밀크 피치 아가판서스"
+          }
+        },
+        {
+          "color": "baby_blue",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Baby Blue Agapanthus",
+            "zh-CN": "摇蓝百子莲",
+            "zh-TW": "搖藍百子蓮",
+            "ja": "ベビーブルーのアガパンサス",
+            "ko": "요람빛 아가판서스"
+          }
+        },
+        {
+          "color": "black_velvet",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Black Velvet Agapanthus",
+            "zh-CN": "黑绒百子莲",
+            "zh-TW": "黑絨百子蓮",
+            "ja": "ブラックベルベットのアガパンサス",
+            "ko": "검은 벨벳 아가판서스"
+          }
+        }
+      ],
+      "recipes": [
+        {
+          "parentA": "white",
+          "parentB": "blue_and_white",
+          "result": "baby_blue"
+        },
+        {
+          "parentA": "purple",
+          "parentB": "blush",
+          "result": "black_velvet"
+        },
+        {
+          "parentA": "blue",
+          "parentB": "white",
+          "result": "blue_and_white"
+        },
+        {
+          "parentA": "purple",
+          "parentB": "white",
+          "result": "blush"
+        }
+      ]
+    },
+    {
+      "id": "king_protea",
+      "slug": "king-protea",
+      "guideUrl": "https://xbgd.fun/en/guides/flower-recipes/king-protea/",
+      "names": {
+        "en": "King Protea",
+        "zh-CN": "帝王花",
+        "zh-TW": "帝王花",
+        "ja": "キングプロテア",
+        "ko": "제왕화"
+      },
+      "variants": [
+        {
+          "color": "purple",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Purple King Protea",
+            "zh-CN": "紫帝王花",
+            "zh-TW": "紫帝王花",
+            "ja": "紫のキングプロテア",
+            "ko": "보라 제왕화"
+          }
+        },
+        {
+          "color": "white",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "White King Protea",
+            "zh-CN": "白帝王花",
+            "zh-TW": "白帝王花",
+            "ja": "白いキングプロテア",
+            "ko": "하얀 제왕화"
+          }
+        },
+        {
+          "color": "red",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Red King Protea",
+            "zh-CN": "红帝王花",
+            "zh-TW": "紅帝王花",
+            "ja": "赤いキングプロテア",
+            "ko": "붉은 제왕화"
+          }
+        },
+        {
+          "color": "blush",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Blush King Protea",
+            "zh-CN": "奶桃帝王花",
+            "zh-TW": "奶桃帝王花",
+            "ja": "ベビーピンクのキングプロテア",
+            "ko": "밀크 피치 제왕화"
+          }
+        },
+        {
+          "color": "russet",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Russet King Protea",
+            "zh-CN": "瑰茶帝王花",
+            "zh-TW": "瑰茶帝王花",
+            "ja": "ブリックレッドのキングプロテア",
+            "ko": "로즈 티 제왕화"
+          }
+        },
+        {
+          "color": "sunset",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Sunset King Protea",
+            "zh-CN": "炽霞帝王花",
+            "zh-TW": "熾霞帝王花",
+            "ja": "サンセットグロウのキングプロテア",
+            "ko": "붉은 노을빛 제왕화"
+          }
+        }
+      ],
+      "recipes": [
+        {
+          "parentA": "russet",
+          "parentB": "russet",
+          "result": "sunset"
+        },
+        {
+          "parentA": "purple",
+          "parentB": "white",
+          "result": "blush"
+        },
+        {
+          "parentA": "red",
+          "parentB": "red",
+          "result": "russet"
+        }
+      ]
+    },
+    {
+      "id": "bellflower",
+      "slug": "bellflower",
+      "guideUrl": "https://xbgd.fun/en/guides/flower-recipes/bellflower/",
+      "names": {
+        "en": "Bellflower",
+        "zh-CN": "风铃草",
+        "zh-TW": "風鈴草",
+        "ja": "フウリンソウ",
+        "ko": "초롱꽃"
+      },
+      "variants": [
+        {
+          "color": "white",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "White Bellflower",
+            "zh-CN": "白风铃草",
+            "zh-TW": "白風鈴草",
+            "ja": "白いフウリンソウ",
+            "ko": "하얀 초롱꽃"
+          }
+        },
+        {
+          "color": "yellow",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Yellow Bellflower",
+            "zh-CN": "黄风铃草",
+            "zh-TW": "黃花風鈴草",
+            "ja": "黄色いフウリンソウ",
+            "ko": "노란 초롱꽃"
+          }
+        },
+        {
+          "color": "teal",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Teal Bellflower",
+            "zh-CN": "青风铃草",
+            "zh-TW": "青風鈴草",
+            "ja": "青いフウリンソウ",
+            "ko": "푸른 초롱꽃"
+          }
+        },
+        {
+          "color": "coral",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Coral Bellflower",
+            "zh-CN": "浅粉风铃草",
+            "zh-TW": "淺粉風鈴草",
+            "ja": "パステルピーチのフウリンソウ",
+            "ko": "연분홍 초롱꽃"
+          }
+        },
+        {
+          "color": "sky_blue",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Sky Blue Bellflower",
+            "zh-CN": "淡蓝风铃草",
+            "zh-TW": "淡藍風鈴草",
+            "ja": "スカイブルーのフウリンソウ",
+            "ko": "연푸른 초롱꽃"
+          }
+        },
+        {
+          "color": "rose_pink",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Rose Pink Bellflower",
+            "zh-CN": "绯粉风铃草",
+            "zh-TW": "緋粉風鈴草",
+            "ja": "ローズピンクのフウリンソウ",
+            "ko": "진분홍 초롱꽃"
+          }
+        },
+        {
+          "color": "starlace",
+          "tier": "gold",
+          "shop": false,
+          "names": {
+            "en": "Starlace Bellflower",
+            "zh-CN": "星漫风铃草",
+            "zh-TW": "星漫風鈴草",
+            "ja": "スターレースのフウリンソウ",
+            "ko": "별빛 초롱꽃"
+          }
+        }
+      ],
+      "recipes": [
+        {
+          "parentA": "rose_pink",
+          "parentB": "sky_blue",
+          "result": "starlace"
+        },
+        {
+          "parentA": "yellow",
+          "parentB": "coral",
+          "result": "rose_pink"
+        },
+        {
+          "parentA": "white",
+          "parentB": "white",
+          "result": "coral"
+        },
+        {
+          "parentA": "yellow",
+          "parentB": "teal",
+          "result": "sky_blue"
+        }
+      ]
+    },
+    {
+      "id": "canna",
+      "slug": "canna",
+      "guideUrl": "https://xbgd.fun/en/guides/flower-recipes/canna/",
+      "names": {
+        "en": "Canna",
+        "zh-CN": "美人蕉",
+        "zh-TW": "美人蕉",
+        "ja": "カンナ",
+        "ko": "칸나"
+      },
+      "variants": [
+        {
+          "color": "red",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Red Canna",
+            "zh-CN": "红美人蕉",
+            "zh-TW": "紅美人蕉",
+            "ja": "赤いカンナ",
+            "ko": "빨간 칸나"
+          }
+        },
+        {
+          "color": "orange",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Orange Canna",
+            "zh-CN": "橙美人蕉",
+            "zh-TW": "橙美人蕉",
+            "ja": "オレンジのカンナ",
+            "ko": "주황 칸나"
+          }
+        },
+        {
+          "color": "yellow",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Yellow Canna",
+            "zh-CN": "黄美人蕉",
+            "zh-TW": "黃美人蕉",
+            "ja": "黄色いカンナ",
+            "ko": "노란 칸나"
+          }
+        },
+        {
+          "color": "blush",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Blush Canna",
+            "zh-CN": "奶桃美人蕉",
+            "zh-TW": "奶桃美人蕉",
+            "ja": "ベビーピンクのカンナ",
+            "ko": "밀크 피치 칸나"
+          }
+        },
+        {
+          "color": "saffron",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Saffron Canna",
+            "zh-CN": "炽金美人蕉",
+            "zh-TW": "熾金美人蕉",
+            "ja": "ゴールドフレイムのカンナ",
+            "ko": "불타는 금빛 칸나"
+          }
+        },
+        {
+          "color": "jade_gold",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Jade Gold Canna",
+            "zh-CN": "玉金美人蕉",
+            "zh-TW": "玉金美人蕉",
+            "ja": "パステルイエローのカンナ",
+            "ko": "옥빛 금색 칸나"
+          }
+        },
+        {
+          "color": "champagne",
+          "tier": "gold",
+          "shop": false,
+          "names": {
+            "en": "Champagne Canna",
+            "zh-CN": "香槟美人蕉",
+            "zh-TW": "香檳美人蕉",
+            "ja": "シャンパンカラーのカンナ",
+            "ko": "샴페인 칸나"
+          }
+        }
+      ],
+      "recipes": [
+        {
+          "parentA": "blush",
+          "parentB": "jade_gold",
+          "result": "champagne"
+        },
+        {
+          "parentA": "saffron",
+          "parentB": "saffron",
+          "result": "jade_gold"
+        },
+        {
+          "parentA": "red",
+          "parentB": "orange",
+          "result": "blush"
+        },
+        {
+          "parentA": "yellow",
+          "parentB": "yellow",
+          "result": "saffron"
+        }
+      ]
+    },
+    {
+      "id": "dahlia",
+      "slug": "dahlia",
+      "guideUrl": "https://xbgd.fun/en/guides/flower-recipes/dahlia/",
+      "names": {
+        "en": "Dwarf Dahlia",
+        "zh-CN": "小丽花",
+        "zh-TW": "小理花",
+        "ja": "ダリア",
+        "ko": "미니 달리아"
+      },
+      "variants": [
+        {
+          "color": "yellow",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Yellow Dwarf Dahlia",
+            "zh-CN": "黄小丽花",
+            "zh-TW": "黃小理花",
+            "ja": "黄色いダリア",
+            "ko": "노란 미니 달리아"
+          }
+        },
+        {
+          "color": "teal",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Teal Dwarf Dahlia",
+            "zh-CN": "青小丽花",
+            "zh-TW": "青小理花",
+            "ja": "青いダリア",
+            "ko": "파란 미니 달리아"
+          }
+        },
+        {
+          "color": "orange",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Orange Dwarf Dahlia",
+            "zh-CN": "橙小丽花",
+            "zh-TW": "橙小理花",
+            "ja": "オレンジのダリア",
+            "ko": "주황 미니 달리아"
+          }
+        },
+        {
+          "color": "cream",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Cream Dwarf Dahlia",
+            "zh-CN": "奶黄小丽花",
+            "zh-TW": "奶黃小理花",
+            "ja": "クリームイエローのダリア",
+            "ko": "크림 노랑 미니 달리아"
+          }
+        },
+        {
+          "color": "pastel_pink",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Pastel Pink Dwarf Dahlia",
+            "zh-CN": "淡粉小丽花",
+            "zh-TW": "淡粉小理花",
+            "ja": "パステルピンクのダリア",
+            "ko": "연분홍 미니 달리아"
+          }
+        },
+        {
+          "color": "blush",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Blush Dwarf Dahlia",
+            "zh-CN": "奶桃小丽花",
+            "zh-TW": "奶桃小理花",
+            "ja": "ベビーピンクのダリア",
+            "ko": "밀크 피치 미니 달리아"
+          }
+        },
+        {
+          "color": "amethyst",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Amethyst Dwarf Dahlia",
+            "zh-CN": "嫣紫小丽花",
+            "zh-TW": "嫣紫小理花",
+            "ja": "マゼンタのダリア",
+            "ko": "고운 보랏빛 미니 달리아"
+          }
+        }
+      ],
+      "recipes": [
+        {
+          "parentA": "cream",
+          "parentB": "pastel_pink",
+          "result": "blush"
+        },
+        {
+          "parentA": "pastel_pink",
+          "parentB": "pastel_pink",
+          "result": "amethyst"
+        },
+        {
+          "parentA": "yellow",
+          "parentB": "teal",
+          "result": "cream"
+        },
+        {
+          "parentA": "yellow",
+          "parentB": "orange",
+          "result": "pastel_pink"
+        }
+      ]
+    },
+    {
+      "id": "sunflower",
+      "slug": "sunflower",
+      "guideUrl": "https://xbgd.fun/en/guides/flower-recipes/sunflower/",
+      "names": {
+        "en": "Sunflower",
+        "zh-CN": "向日葵",
+        "zh-TW": "向日葵",
+        "ja": "ヒマワリ",
+        "ko": "해바라기"
+      },
+      "variants": [
+        {
+          "color": "yellow",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Yellow Sunflower",
+            "zh-CN": "黄向日葵",
+            "zh-TW": "黃向日葵",
+            "ja": "黄色いヒマワリ",
+            "ko": "노란 해바라기"
+          }
+        },
+        {
+          "color": "red",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Red Sunflower",
+            "zh-CN": "红向日葵",
+            "zh-TW": "紅向日葵",
+            "ja": "赤いヒマワリ",
+            "ko": "붉은 해바라기"
+          }
+        },
+        {
+          "color": "green",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Green Sunflower",
+            "zh-CN": "绿向日葵",
+            "zh-TW": "綠向日葵",
+            "ja": "緑のヒマワリ",
+            "ko": "초록 해바라기"
+          }
+        },
+        {
+          "color": "tangerine",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Tangerine Sunflower",
+            "zh-CN": "炽橙向日葵",
+            "zh-TW": "熾橙向日葵",
+            "ja": "タンジェリンのヒマワリ",
+            "ko": "오렌지 해바라기"
+          }
+        },
+        {
+          "color": "cream",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Cream Sunflower",
+            "zh-CN": "奶黄向日葵",
+            "zh-TW": "奶黃向日葵",
+            "ja": "クリームイエローのヒマワリ",
+            "ko": "크림 노랑 해바라기"
+          }
+        },
+        {
+          "color": "pastel_pink",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Pastel Pink Sunflower",
+            "zh-CN": "淡粉向日葵",
+            "zh-TW": "淡粉向日葵",
+            "ja": "パステルピンクのヒマワリ",
+            "ko": "연분홍 해바라기"
+          }
+        }
+      ],
+      "recipes": [
+        {
+          "parentA": "tangerine",
+          "parentB": "cream",
+          "result": "pastel_pink"
+        },
+        {
+          "parentA": "yellow",
+          "parentB": "red",
+          "result": "tangerine"
+        },
+        {
+          "parentA": "green",
+          "parentB": "green",
+          "result": "cream"
+        }
+      ]
+    },
+    {
+      "id": "amaryllis",
+      "slug": "amaryllis",
+      "guideUrl": "https://xbgd.fun/en/guides/flower-recipes/amaryllis/",
+      "names": {
+        "en": "Amaryllis",
+        "zh-CN": "朱顶红",
+        "zh-TW": "孤挺花",
+        "ja": "アマリリス",
+        "ko": "아마릴리스"
+      },
+      "variants": [
+        {
+          "color": "red",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Red Amaryllis",
+            "zh-CN": "红朱顶红",
+            "zh-TW": "紅孤挺花",
+            "ja": "赤いアマリリス",
+            "ko": "붉은 아마릴리스"
+          }
+        },
+        {
+          "color": "white",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "White Amaryllis",
+            "zh-CN": "白朱顶红",
+            "zh-TW": "白孤挺花",
+            "ja": "白いアマリリス",
+            "ko": "하얀 아마릴리스"
+          }
+        },
+        {
+          "color": "orange",
+          "tier": "base",
+          "shop": true,
+          "names": {
+            "en": "Orange Amaryllis",
+            "zh-CN": "橘朱顶红",
+            "zh-TW": "橘孤挺花",
+            "ja": "オレンジのアマリリス",
+            "ko": "주황 아마릴리스"
+          }
+        },
+        {
+          "color": "blush",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Blush Amaryllis",
+            "zh-CN": "奶桃朱顶红",
+            "zh-TW": "奶桃孤挺花",
+            "ja": "ベビーピンクのアマリリス",
+            "ko": "밀크 피치 아마릴리스"
+          }
+        },
+        {
+          "color": "canary",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Canary Amaryllis",
+            "zh-CN": "雀黄朱顶红",
+            "zh-TW": "雀黃孤挺花",
+            "ja": "カナリーイエローのアマリリス",
+            "ko": "참새빛 아마릴리스"
+          }
+        },
+        {
+          "color": "lime",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Lime Amaryllis",
+            "zh-CN": "青夏朱顶红",
+            "zh-TW": "青夏孤挺花",
+            "ja": "ライムカラーのアマリリス",
+            "ko": "푸른 여름 아마릴리스"
+          }
+        }
+      ],
+      "recipes": [
+        {
+          "parentA": "canary",
+          "parentB": "canary",
+          "result": "lime"
+        },
+        {
+          "parentA": "red",
+          "parentB": "white",
+          "result": "blush"
+        },
+        {
+          "parentA": "orange",
+          "parentB": "orange",
+          "result": "canary"
+        }
+      ]
+    },
+    {
+      "id": "violet",
+      "slug": "violet",
+      "guideUrl": "https://xbgd.fun/en/guides/flower-recipes/violet/",
+      "names": {
+        "en": "Stock",
+        "zh-CN": "紫罗兰",
+        "zh-TW": "紫羅蘭",
+        "ja": "ストック",
+        "ko": "제비꽃"
+      },
+      "variants": [
+        {
+          "color": "purple",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Purple Stock",
+            "zh-CN": "紫罗兰",
+            "zh-TW": "紫羅蘭",
+            "ja": "ストック",
+            "ko": "제비꽃"
+          }
+        },
+        {
+          "color": "pink",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Pink Stock",
+            "zh-CN": "粉紫罗兰",
+            "zh-TW": "粉紫羅蘭",
+            "ja": "ピンクのストック",
+            "ko": "분홍 제비꽃"
+          }
+        },
+        {
+          "color": "teal",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Teal Stock",
+            "zh-CN": "青紫罗兰",
+            "zh-TW": "青紫羅蘭",
+            "ja": "青いストック",
+            "ko": "파란 제비꽃"
+          }
+        },
+        {
+          "color": "fuchsia",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Fuchsia Stock",
+            "zh-CN": "嫣红紫罗兰",
+            "zh-TW": "嫣紅紫羅蘭",
+            "ja": "ワインレッドのストック",
+            "ko": "진홍빛 제비꽃"
+          }
+        },
+        {
+          "color": "primrose",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Primrose Stock",
+            "zh-CN": "鹅黄紫罗兰",
+            "zh-TW": "鵝黃紫羅蘭",
+            "ja": "バターイエローのストック",
+            "ko": "연노랑 제비꽃"
+          }
+        },
+        {
+          "color": "twilight",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Twilight Stock",
+            "zh-CN": "嫣夜紫罗兰",
+            "zh-TW": "嫣夜紫羅蘭",
+            "ja": "トワイライトのストック",
+            "ko": "고운 밤빛 제비꽃"
+          }
+        },
+        {
+          "color": "black_velvet",
+          "tier": "gold",
+          "shop": false,
+          "names": {
+            "en": "Dusty Stock",
+            "zh-CN": "雾绒紫罗兰",
+            "zh-TW": "霧絨紫羅蘭",
+            "ja": "ロイヤルパープルのストック",
+            "ko": "안개 벨벳 제비꽃"
+          }
+        },
+        {
+          "color": "night_star",
+          "tier": "gold",
+          "shop": false,
+          "names": {
+            "en": "Nightstar Stock",
+            "zh-CN": "星什紫罗兰",
+            "zh-TW": "星什紫羅蘭",
+            "ja": "ナイトスターのストック",
+            "ko": "별무리 제비꽃"
+          }
+        }
+      ],
+      "recipes": [
+        {
+          "parentA": "twilight",
+          "parentB": "twilight",
+          "result": "black_velvet"
+        },
+        {
+          "parentA": "primrose",
+          "parentB": "twilight",
+          "result": "night_star"
+        },
+        {
+          "parentA": "purple",
+          "parentB": "fuchsia",
+          "result": "twilight"
+        },
+        {
+          "parentA": "purple",
+          "parentB": "pink",
+          "result": "fuchsia"
+        },
+        {
+          "parentA": "pink",
+          "parentB": "teal",
+          "result": "primrose"
+        }
+      ]
+    },
+    {
+      "id": "portulaca",
+      "slug": "portulaca",
+      "guideUrl": "https://xbgd.fun/en/guides/flower-recipes/portulaca/",
+      "names": {
+        "en": "Moss Rose",
+        "zh-CN": "大花马齿苋",
+        "zh-TW": "松葉牡丹",
+        "ja": "マツバボタン",
+        "ko": "채송화"
+      },
+      "variants": [
+        {
+          "color": "purple",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Purple Moss Rose",
+            "zh-CN": "紫大花马齿苋",
+            "zh-TW": "紫松葉牡丹",
+            "ja": "紫のマツバボタン",
+            "ko": "보라 채송화"
+          }
+        },
+        {
+          "color": "white",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "White Moss Rose",
+            "zh-CN": "白大花马齿苋",
+            "zh-TW": "白松葉牡丹",
+            "ja": "白いマツバボタン",
+            "ko": "하얀 채송화"
+          }
+        },
+        {
+          "color": "yellow",
+          "tier": "base",
+          "shop": false,
+          "names": {
+            "en": "Yellow Moss Rose",
+            "zh-CN": "黄大花马齿苋",
+            "zh-TW": "黃松葉牡丹",
+            "ja": "黄色いマツバボタン",
+            "ko": "노란 채송화"
+          }
+        },
+        {
+          "color": "fuchsia",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Fuchsia Moss Rose",
+            "zh-CN": "嫣红大花马齿苋",
+            "zh-TW": "嫣紅松葉牡丹",
+            "ja": "ワインレッドのマツバボタン",
+            "ko": "진홍색 채송화"
+          }
+        },
+        {
+          "color": "tangerine",
+          "tier": "blue",
+          "shop": false,
+          "names": {
+            "en": "Tangerine Moss Rose",
+            "zh-CN": "炽橙大花马齿苋",
+            "zh-TW": "熾橙松葉牡丹",
+            "ja": "タンジェリンのマツバボタン",
+            "ko": "오렌지 채송화"
+          }
+        },
+        {
+          "color": "blush",
+          "tier": "purple",
+          "shop": false,
+          "names": {
+            "en": "Blush Moss Rose",
+            "zh-CN": "奶桃大花马齿苋",
+            "zh-TW": "奶桃松葉牡丹",
+            "ja": "ベビーピンクのマツバボタン",
+            "ko": "밀크 피치 채송화"
+          }
+        },
+        {
+          "color": "sunset",
+          "tier": "gold",
+          "shop": false,
+          "names": {
+            "en": "Amberglow Moss Rose",
+            "zh-CN": "绮霞大花马齿苋",
+            "zh-TW": "綺霞松葉牡丹",
+            "ja": "アンバーグロウのマツバボタン",
+            "ko": "고운 노을빛 채송화"
+          }
+        },
+        {
+          "color": "pink_sunset",
+          "tier": "gold",
+          "shop": false,
+          "names": {
+            "en": "Alpenglow Moss Rose",
+            "zh-CN": "霞粉大花马齿苋",
+            "zh-TW": "霞粉松葉牡丹",
+            "ja": "ピンクサンセットのマツバボタン",
+            "ko": "노을빛 분홍 채송화"
+          }
+        }
+      ],
+      "recipes": [
+        {
+          "parentA": "yellow",
+          "parentB": "blush",
+          "result": "sunset"
+        },
+        {
+          "parentA": "blush",
+          "parentB": "blush",
+          "result": "pink_sunset"
+        },
+        {
+          "parentA": "white",
+          "parentB": "fuchsia",
+          "result": "blush"
+        },
+        {
+          "parentA": "purple",
+          "parentB": "white",
+          "result": "fuchsia"
+        },
+        {
+          "parentA": "purple",
+          "parentB": "yellow",
+          "result": "tangerine"
+        }
+      ]
+    }
+  ]
+}
